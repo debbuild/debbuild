@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: DEBBUILD 24.12.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-11 07:38+0100\n"
-"PO-Revision-Date: 2026-11-22 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "debbuild/master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: debbuild:1828
 msgid "  Continuing anyway.\n"
@@ -82,11 +82,11 @@ msgstr " nav atrasts.  Nevar pārbaudīt būvēšanas atkarības.\n"
 
 #: debbuild:652
 msgid " of "
-msgstr " failā "
+msgstr " datnē "
 
 #: debbuild:1391
 msgid " script file "
-msgstr " skripta fails "
+msgstr " skripta datne "
 
 #: debbuild:555
 msgid " stage.  Ignoring.\n"
@@ -178,7 +178,7 @@ msgstr "Nevar uzbūvēt "
 
 #: debbuild:1182
 msgid "Can't handle unknown file type '"
-msgstr "Nevar apstrādāt nezināmu faila tipu '"
+msgstr "Nevar apstrādāt nezināmu datnes tipu '"
 
 #: debbuild:1976
 msgid "Can't install "
@@ -226,7 +226,7 @@ msgstr "Izvilkta pirmkoda pakotne "
 
 #: debbuild:1492
 msgid "File not found: "
-msgstr "Fails nav atrasts: "
+msgstr "Datne nav atrasta: "
 
 #: debbuild:2468
 msgid "Lua Error:"
@@ -254,15 +254,15 @@ msgstr "Apvieno ar skriptu 'pre'.\n"
 
 #: debbuild:402
 msgid "No 'os-release' file or 'lsb_release' program found.\n"
-msgstr "Nav atrasts ne fails 'os-release', ne programma 'lsb_release'.\n"
+msgstr "Nav atrasta ne datne 'os-release', ne programma 'lsb_release'.\n"
 
 #: debbuild:586
 msgid "No .spec file specified!  Exiting.\n"
-msgstr "Nav norādīts .spec fails!  Iziet.\n"
+msgstr "Nav norādīta .spec datne!  Iziet.\n"
 
 #: debbuild:49
 msgid "No .spec file to work with!  Exiting.\n"
-msgstr "Nav .spec faila, ar ko strādāt!  Iziet.\n"
+msgstr "Nav .spec datnes, ar ko strādāt!  Iziet.\n"
 
 #: debbuild:139
 msgid "No Lua module loaded"
@@ -270,7 +270,7 @@ msgstr "Nav ielādēts Lua modulis"
 
 #: debbuild:180
 msgid "No tarfile specified!  Exiting.\n"
-msgstr "Nav norādīts tar fails!  Iziet.\n"
+msgstr "Nav norādīta tar datne!  Iziet.\n"
 
 #: debbuild:1721
 msgid "Signed binary package "
@@ -308,7 +308,7 @@ msgstr "Nezināms tags '%"
 #: debbuild:716
 #, perl-format
 msgid "Unmatched %else at end of file.  Missing %endif.\n"
-msgstr "Nesapārots %else faila beigās.  Trūkst %endif.\n"
+msgstr "Nesapārots %else datnes beigās.  Trūkst %endif.\n"
 
 #: debbuild:702
 #, perl-format
@@ -323,12 +323,12 @@ msgstr "Nesapārots %endif rindā "
 #: debbuild:698
 #, perl-format
 msgid "Unmatched %if at end of file.  Missing %else/%endif.\n"
-msgstr "Nesapārots %if faila beigās.  Trūkst %else/%endif.\n"
+msgstr "Nesapārots %if datnes beigās.  Trūkst %else/%endif.\n"
 
 #: debbuild:1010
 #, perl-format
 msgid "Unmatched %if at end of file.  Missing %endif.\n"
-msgstr "Nesapārots %if faila beigās.  Trūkst %endif.\n"
+msgstr "Nesapārots %if datnes beigās.  Trūkst %endif.\n"
 
 #: debbuild:875 debbuild:975
 msgid "Upgrading relationship to Requires:.\n"
@@ -365,4 +365,4 @@ msgstr "Uzrakstīta pirmkoda pakotne "
 
 #: debbuild:587
 msgid "specfile ("
-msgstr "spec fails ("
+msgstr "spec datne ("
