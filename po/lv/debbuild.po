@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: DEBBUILD 24.12.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-11 07:38+0100\n"
-"PO-Revision-Date: 2026-12-03 15:57+0000\n"
+"PO-Revision-Date: 2026-12-15 09:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "debbuild/master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: debbuild:1828
 msgid "  Continuing anyway.\n"
@@ -166,7 +166,7 @@ msgstr ":' .deb pakotnes neatbalsta dabiski.\n"
 #: debbuild:981 debbuild:985
 #, perl-format
 msgid ":' outside %if wrapper\n"
-msgstr ":' ārpus %if ietvara\n"
+msgstr ":' ārpus %if ietinēja\n"
 
 #: debbuild:170
 msgid "Can't --rebuild with "
