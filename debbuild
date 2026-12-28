@@ -2109,8 +2109,10 @@ sub expandmacros {
       $value = '' unless defined($macroparms->{$macro}) xor $qex =~ /!/; # equivalence
       $m = expandmacros($value);
     } elsif ( ($qex,$macro,$value) = $m =~ /\A\{([?!]+)(\w+)(?::(.+))?\}\z/m ) {
-      $value //= ($specglobals{$macro} or '');
-      $value = '' unless $specglobals{$macro} xor $qex =~ /!/; # equivalence
+      # Look up preamble tags in the same order as expd_simple.
+      my $definition = $specglobals{$macro} // $pkgdata{main}{$macro};
+      $value //= $definition // '';
+      $value = '' unless defined($definition) xor $qex =~ /!/; # equivalence
       $value = '' if $macro eq 'verbose' and defined $specglobals{$macro}; # shut up!
       $m = expandmacros($value);
     } elsif ( my ($prefix,$arg) = $m =~ /\A\{(\w+):(.*)\}\z/s ) {
